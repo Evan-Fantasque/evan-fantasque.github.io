@@ -9,6 +9,13 @@
 
 两个页面使用预先生成的演示数据。各自从独立仓库发布，首页不保存采集记录、聊天记录或部署凭据。
 
+## 非开源项目
+
+- **Project Pygoscelis（企鹅计划）** 涵盖实时交互架构、角色技能和特效性能优化。
+- **PASS Practice** 是面向同伴学习辅导员的团队项目，介绍多模态反馈、模型评测和质量保障。
+
+此处仅展示项目简介和限定测试条件的汇总结果。项目源码、原始素材和评测数据均未收录。
+
 ## 自动化工具
 
 [autodoriUI](https://github.com/Evan-Fantasque/autodoriUI) 基于 [EvATive7/autodori](https://github.com/EvATive7/autodori) 增加图形界面和调试功能。后续项目 [MAautodori](https://github.com/Evan-Fantasque/MAautodori) 使用 MaaFramework 和 MXU，实现单人任务编排、运行诊断与客户端更新。

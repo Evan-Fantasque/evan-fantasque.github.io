@@ -46,8 +46,29 @@ h1{font-size:clamp(36px,4.3vw,57px);letter-spacing:-.045em;margin:12px 0}
 .primary:hover svg{transform:translateX(3px)}
 .secondary svg,.links svg,footer svg{width:15px;height:15px}
 .note{margin-top:16px;text-align:center}
-#automation{padding:74px 0 68px;scroll-margin-top:-36px}
-#automation h2{font-size:clamp(27px,3.25vw,40px);letter-spacing:-.03em;margin:12px 0}
+#projects,#automation{padding-top:70px;scroll-margin-top:-30px}
+#automation{padding-bottom:68px}
+.section-title,.scope,.byline,.studies,.studies article{display:flex}
+.section-title,.scope,.byline{align-items:center}
+.section-title{justify-content:space-between;gap:10px;flex-wrap:wrap}
+.scope{gap:6px;color:#536563;font-size:14px}
+.scope svg{height:16px;width:16px}
+.studies{margin-top:18px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.studies article{min-width:0;flex:1;flex-direction:column;margin:30px 0;padding-right:36px;--tone:#0b7162}
+.studies article+article{padding:0 0 0 36px;border-left:1px solid var(--rule);--tone:#69529f}
+.byline{gap:12px}
+.byline svg{width:30px;height:30px;color:var(--tone)}
+.byline h3{font-size:26px;letter-spacing:-.75px}
+.themes{font-size:15px;font-weight:600;color:var(--tone);margin:12px 0}
+.context,.work{color:var(--body);font-size:15px;line-height:1.85;text-wrap:pretty}
+.work{margin:9px 0 21px}
+.result{margin-top:auto;padding:17px 19px;background:#eaf4f0;border-radius:11px;color:#375654;font-size:13px}
+.studies article+article .result{background:#f0eef9;color:#4d466b}
+.metric{font-size:29px;line-height:1.25;letter-spacing:-.03em;font-weight:700;color:var(--tone);font-variant-numeric:tabular-nums;margin-bottom:7px}
+.metric span{font-weight:500;color:var(--ink)}
+.metric .to{padding:0 4px;color:var(--tone)}
+.metric small{font-size:17px;letter-spacing:0}
+#projects h2,#automation h2{font-size:clamp(27px,3.25vw,40px);letter-spacing:-.03em;margin:12px 0}
 .history{margin-top:30px;border-top:1px solid var(--rule)}
 .history article{position:relative;display:grid;grid-template-columns:24% minmax(0,1fr) max-content;align-items:start;gap:35px;padding:33px 15px 33px 40px}
 .history article+article{border-top:1px solid var(--rule)}
@@ -64,7 +85,9 @@ h1{font-size:clamp(36px,4.3vw,57px);letter-spacing:-.045em;margin:12px 0}
 .links a{justify-content:space-between;gap:14px}
 footer.wrap{padding:26px 0 34px;border-top:1px solid var(--rule);justify-content:space-between;font-size:14px;font-weight:600}
 @media(max-width:900px){
- .bar{gap:22px}
+ .bar{gap:15px}
+ .studies article{padding-right:20px}
+ .studies article+article{padding-left:20px}
  nav{gap:17px}
  #toggle{padding:0 14px}
  .utilities{gap:14px}
@@ -73,6 +96,11 @@ footer.wrap{padding:26px 0 34px;border-top:1px solid var(--rule);justify-content
  .history article{grid-template-columns:minmax(156px,25%) minmax(0,1fr);gap:17px 25px}
  .links{grid-column:2;display:flex;gap:25px;margin-top:0}
  .links a{gap:7px}
+}
+@media(max-width:820px){
+ nav{display:none}
+ .utilities{margin-left:auto}
+ #toggle{border-left:none}
 }
 @media(max-width:740px){
  .bar{height:65px;justify-content:space-between;gap:7px}
@@ -92,7 +120,17 @@ footer.wrap{padding:26px 0 34px;border-top:1px solid var(--rule);justify-content
  .actions{margin-top:18px}
  .meta{font-size:12px;letter-spacing:0}
  .note{text-align:left}
- #automation{padding:51px 0 28px}
+ #automation,#projects{padding-top:50px}
+ #automation{padding-bottom:28px}
+ .section-title{display:block}
+ .scope{font-size:13px}
+ .studies{display:block}
+ .studies article,.studies article+article{margin:0;padding:25px 0;border-left:0}
+ .studies article+article{border-top:1px solid var(--rule)}
+ .byline h3{font-size:23px}
+ .themes{font-size:14px}
+ .metric{font-size:25px}
+ .context,.work{font-size:15px}
  .history{margin-top:20px}
  .history article{display:block;padding:24px 0 25px 30px}
  .history article::after{top:30px}

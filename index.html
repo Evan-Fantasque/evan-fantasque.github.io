@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-  <meta name="description" content="Evan-Fantasque 的开发作品集。在线体验 EwerTrace 和 TierRouter，了解从 autodoriUI 到 MAautodori 的自动化工具开发。">
+  <meta name="description" content="Evan-Fantasque 的开发作品集。在线体验 EwerTrace 和 TierRouter，了解企鹅计划、PASS Practice 和从 autodoriUI 到 MAautodori 的自动化工具开发。">
   <title>Evan-Fantasque · 开发作品集</title>
   <link rel="canonical" href="https://evan-fantasque.github.io/">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
@@ -22,6 +22,7 @@
       <a class="identity" href="./"><img width="34" height="34" src="mark.svg" alt="">Evan-Fantasque</a>
       <nav>
         <a href="#showcases" data-en="Live demos">在线演示</a>
+        <a href="#projects" data-en="Projects">项目案例</a>
         <a href="#automation" data-en="Automation">自动化工具</a>
       </nav>
       <div class="utilities">
@@ -72,6 +73,51 @@
         </article>
       </div>
       <p class="note" data-en="Both demos replay prepared data in your browser. No login or API keys required. TierRouter is presented in Chinese.">两个演示都在浏览器中回放预先生成的数据，无需登录或配置密钥。</p>
+    </section>
+    <section id="projects" aria-labelledby="projects-title">
+      <p class="eyebrow"><i></i> SELECTED PROJECTS</p>
+      <div class="section-title">
+        <h2 id="projects-title" data-en="Real-time systems & AI evaluation">实时系统与 AI 评测</h2>
+        <span class="scope">
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="4" y="8" width="12" height="10" rx="2"/><path d="M6.5 8V5a3.5 3.5 0 0 1 7 0v3M10 12v2"/>
+          </svg>
+          <span data-en="Closed source · Project summaries">非开源 · 仅展示项目介绍</span>
+        </span>
+      </div>
+      <div class="studies">
+        <article>
+          <div class="byline">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+              <path d="m16 3 14 7-14 7L2 10Z" fill="#bee9df"/><path d="m2 16 14 7 14-7M2 22l14 7 14-7"/>
+            </svg>
+            <h3>Project Pygoscelis</h3>
+          </div>
+          <p class="themes" data-en="Systems architecture · Real-time interaction · Performance">复杂系统架构 · 实时交互 · 性能优化</p>
+          <p class="context" data-en="A single-player action RPG prototype built with Unreal Engine 5 and C++. The Gameplay Ability System coordinates skill activation and cooldowns. Queued inputs, the cast bar, animation and visual effects stay aligned as the player moves or interrupts a cast.">「企鹅计划」是基于 Unreal Engine 5 与 C++ 的单人动作 RPG 原型。通过 GAS 管理技能释放与冷却，协调输入队列、施法进度、角色动画和特效，让移动与打断及时反映在战斗界面中。</p>
+          <p class="work" data-en="Profiling a particle-heavy effect exposed repeated transform and curve calculations. Reusing results within each update and updating trail meshes in place preserved the original sample density.">针对粒子密集时的卡顿，定位到重复的挂点变换和曲线求值。在单次更新内复用计算结果，拖尾网格拓扑不变时就地更新，保留原有采样精度。</p>
+          <div class="result">
+            <p class="metric"><span>100.04</span> <span class="to">→</span> 8.03 <small>ms</small></p>
+            <p data-en="Median CPU time per update for one effect, at the same 1.25 s playback position. This measurement covers the effect update only.">同一特效在播放至 1.25 秒时，单次更新的 CPU 耗时中位数。测量范围仅限该特效的更新过程。</p>
+          </div>
+        </article>
+        <article>
+          <div class="byline">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <rect x="2" y="4" width="28" height="24" rx="7" fill="#e7e0fd"/>
+              <path d="M8 14v4m4-8v12m4-9v6m4-10v14m4-9v4"/>
+            </svg>
+            <h3>PASS Practice</h3>
+          </div>
+          <p class="themes" data-en="Multimodal AI · Model evaluation · Quality assurance">多模态 AI · 模型评测 · 质量保障</p>
+          <p class="context" data-en="A team project for peer learning facilitators rehearsing classroom introductions. I worked on AI dialogue and feedback, linking transcript excerpts, speech timing, pitch and video observations to passages that learners can replay.">面向同伴学习辅导员的课堂宣讲练习平台。团队项目中，我负责生成式 AI 对话与反馈，将转写文本、语音节奏、音高和视频姿态观察关联到可回放的片段，方便练习者核对每条建议。</p>
+          <p class="work" data-en="Blind review tests checked whether feedback was supported by the recording. For example, the system can suggest a gentler invitation without claiming the audience lost interest. Separate paired tests checked transcript edits.">通过盲测检查反馈是否有证据支持。例如，可以建议练习者换用更温和的邀请语气，但不能凭语气推断听众已经走神。另用成对样例检查转写修改。</p>
+          <div class="result">
+            <p class="metric"><span>4/8</span> <span class="to">→</span> 8/8</p>
+            <p data-en="Reference matches for existing rules and the review agent on eight team-authored cases. The agent also matched all six transcript-edit pairs. Results apply only to these fixed tests.">团队自编的 8 个表达反馈样例中，原规则与复核 Agent 分别有 4 个、8 个符合参考判断。另有 6 对转写修改样例全部符合。结果仅限这组固定测试。</p>
+          </div>
+        </article>
+      </div>
     </section>
     <section id="automation">
       <p class="eyebrow"><i></i> PROJECT HISTORY</p>
