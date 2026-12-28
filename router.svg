@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 208" fill="none">
+  <defs>
+    <linearGradient id="paper" x2=".95" y2="1">
+      <stop stop-color="#f0e8fc"/><stop offset=".58" stop-color="#ded9fa"/><stop offset="1" stop-color="#c9c4f5"/>
+    </linearGradient>
+    <linearGradient id="top" x2=".8" y2="1">
+      <stop stop-color="#fcfaff"/><stop offset="1" stop-color="#d5c8ff"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2=".25">
+      <stop stop-color="#b69cf5"/><stop offset=".5" stop-color="#8a70e5"/><stop offset=".5" stop-color="#563cb2"/><stop offset="1" stop-color="#7053cc"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".9" fill="#735bbd" opacity=".3"/></pattern>
+    <g id="tile" stroke="#4e3b9c" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M-66 0v12q0 4 5 7l53 28q8 4 16 0l53-28q5-3 5-7V0" fill="url(#edge)"/>
+      <path d="M-61-6l53-28q8-4 16 0L61-6q10 6 0 12L8 34q-8 4-16 0L-61 6q-10-6 0-12Z" fill="url(#top)"/>
+      <path d="M-55 16l12 6.5" stroke="#f1eaff" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g id="message">
+      <path d="M-21-14h42a8 8 0 0 1 8 8V7a8 8 0 0 1-8 8H-5l-13 8v-8h-3a8 8 0 0 1-8-8V-6a8 8 0 0 1 8-8Z" fill="#fffdfd" stroke="#6858a9" stroke-width="1.6"/>
+      <circle cx="-11" r="3.1" fill="currentColor"/><circle r="3.1" fill="currentColor"/><circle cx="11" r="3.1" fill="currentColor"/>
+    </g>
+    <g id="port"><rect x="-21" y="-16" width="42" height="32" rx="9" fill="#fff" stroke="#674fbe" stroke-width="1.5"/>
+      <path d="M-11 6v-7m7 7V-7M3 6V2m7 4V-4" stroke="currentColor" stroke-linecap="round" stroke-width="4"/></g>
+    <path id="paths" d="M91 69h48c35 0 26 39 61 39h30M126 147h31c32 0 19-39 53-39M340 106h34q25 0 25-26v-9q0-26 24-26h23m-102 61h140m-112 0q27 0 27 28v8q0 25 25 25h22"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h560v208H0z"/>
+  <path fill="url(#dots)" d="M0 0h560v208H0z"/>
+  <path d="m280-10 227 114-227 114L53 104Z" stroke="#8569c4" stroke-dasharray="4 5" opacity=".35"/>
+  <use href="#paths" stroke="#fff" stroke-width="6" opacity=".55"/>
+  <use href="#paths" stroke="#7259c8" stroke-width="2"/>
+  <use href="#message" x="85" y="69" color="#7259cd"/><use href="#message" x="113" y="147" color="#e57991"/>
+  <use href="#port" x="459" y="45" color="#745ed3"/><use href="#port" x="492" y="106" color="#e57991"/><use href="#port" x="459" y="167" color="#339890"/>
+  <g stroke="white" stroke-width="2">
+    <circle cx="174" cy="93" r="5" fill="#745ed3"/><circle cx="178" cy="133" r="5" fill="#e57991"/>
+    <circle cx="399" cy="77" r="5" fill="#745ed3"/><circle cx="433" cy="106" r="5" fill="#e57991"/><circle cx="399" cy="138" r="5" fill="#339890"/>
+  </g>
+  <g transform="translate(279 64)">
+    <use href="#tile" y="67"/><use href="#tile" y="34"/><use href="#tile"/>
+    <path d="M-24 0H0q5 0 10-5l8-7M0 0q6 0 11 5l8 6" stroke="#6748c2" stroke-width="4"/>
+    <circle cx="-24" r="6.5" fill="#6750cc"/><circle cx="21" cy="-12" r="6.5" fill="#298c8c"/><circle cx="21" cy="12" r="6.5" fill="#e87891"/>
+  </g>
+  <path d="M37 141h9m-4.5-4.5v9M513 53h9m-4.5-4.5v9" stroke="#6343ac" stroke-width="1.6"/>
+</svg>

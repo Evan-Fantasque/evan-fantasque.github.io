@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 208" fill="none">
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#e0f6e9"/><stop offset=".5" stop-color="#bceadd"/><stop offset="1" stop-color="#a4dcd9"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x2=".75" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".27" stop-color="#37cdb2"/><stop offset=".55" stop-color="#118994"/><stop offset=".88" stop-color="#195170"/><stop offset="1" stop-color="#0c8479"/>
+    </linearGradient>
+    <radialGradient id="sphere" cx=".32" cy=".22" r=".76">
+      <stop stop-color="#e3ffe9"/><stop offset=".34" stop-color="#79e7bd"/><stop offset=".68" stop-color="#16bfb4"/><stop offset="1" stop-color="#145875"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".9" fill="#238373" opacity=".32"/>
+    </pattern>
+    <pattern id="ticks" width="12" height="14" patternUnits="userSpaceOnUse">
+      <path d="M.5 0v6m6-6v3" stroke="#166258" opacity=".5"/>
+    </pattern>
+    <g id="pin"><circle r="5" fill="#0c665d" stroke="#e6fff9" stroke-width="2"/></g>
+    <path id="snap" d="M-64-45v-19h19M45-64h19v19M64 45v19H45M-45 64h-19V45"/>
+    <path id="wave" d="M-20 140H44c22 0 28-46 47-46s16 71 39 71 16-93 42-93 14 38 37 38h30M321 110h37c32 0 27-59 46-59 24 0 17 94 42 94s24-59 42-59 15 27 36 27h55"/>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h560v208H0z"/>
+  <path fill="url(#dots)" d="M0 0h560v208H0z"/>
+  <path d="M0 110h560M91 66v119M130 66v119M172 66v119M404 29v142M446 29v142M488 29v142M280 0v208" stroke="#247b76" stroke-dasharray="3 4" opacity=".45"/>
+  <path fill="url(#ticks)" d="M0 182h193v13H0zM382 14h180v12H382z"/>
+  <use href="#wave" stroke="#fff" stroke-width="6" opacity=".5"/>
+  <use href="#wave" stroke="#197e72" stroke-width="1.7"/>
+  <use href="#pin" x="91" y="94"/><use href="#pin" x="130" y="165"/><use href="#pin" x="172" y="72"/>
+  <use href="#pin" x="404" y="51"/><use href="#pin" x="446" y="145"/><use href="#pin" x="488" y="86"/>
+  <g transform="translate(280 105)">
+    <circle r="90" fill="#b0f1dc" fill-opacity=".45" stroke="#4caa9c" stroke-dasharray="2 5"/>
+    <circle r="76" fill="#c9f8e3" stroke="#f0fff4" stroke-width="2"/>
+    <circle r="65" stroke="url(#ribbon)" stroke-width="12"/>
+    <circle r="54" stroke="#15786d" stroke-dasharray="1 5" stroke-width="4"/>
+    <circle r="45" fill="url(#sphere)"/>
+    <use href="#snap" stroke="#195964" stroke-width="2.4" stroke-linecap="round"/>
+    <g transform="rotate(-23)">
+      <ellipse rx="120" ry="24" stroke="#175569" stroke-width="2"/>
+      <path d="M-120 0a120 24 0 0 0 240 0" stroke="#f6fffc" stroke-width="3"/>
+      <circle cx="108" cy="10" r="6" fill="#fff" stroke="#126965" stroke-width="2"/>
+    </g>
+    <path d="M-31 0C-6-4-4-6 0-33 4-6 6-4 31 0 6 4 4 6 0 33-4 6-6 4-31 0" fill="#fff"/>
+  </g>
+  <path d="M41 51h9m-4.5-4.5v9M514 164h9m-4.5-4.5v9" stroke="#216960" stroke-width="1.6"/>
+</svg>

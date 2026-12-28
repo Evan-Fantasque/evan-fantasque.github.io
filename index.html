@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Evan-Fantasque 的开发作品集。在线体验 EwerTrace 和 TierRouter，了解从 autodoriUI 到 MAautodori 的自动化工具开发。">
+  <title>Evan-Fantasque · 开发作品集</title>
+  <link rel="canonical" href="https://evan-fantasque.github.io/">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="language.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 20 20"><path d="M4.5 15.5 15.5 4.5M5 4.5h10.5V15" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></symbol>
+    <symbol id="arrow" viewBox="0 0 20 20"><path d="M2 10h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="identity" href="./"><img width="34" height="34" src="mark.svg" alt="">Evan-Fantasque</a>
+      <nav>
+        <a href="#showcases" data-en="Live demos">在线演示</a>
+        <a href="#automation" data-en="Automation">自动化工具</a>
+      </nav>
+      <div class="utilities">
+        <button hidden id="toggle" lang="en" type="button">English</button>
+        <a class="profile" href="https://github.com/Evan-Fantasque">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="showcases">
+      <div class="intro">
+        <p class="eyebrow"><i></i> ENGINEERING PORTFOLIO</p>
+        <h1 data-en="Agent systems & automation">Agent 工具链与自动化</h1>
+        <p class="lead" data-en="How does an agent decide what to do next? Explore the tool calls behind a graphics investigation or follow a message through a multi-model router.">Agent 如何决定下一步？从一次特效排查和一条群聊消息出发，逐步查看工具调用与模型调度。</p>
+      </div>
+      <div class="grid">
+        <article class="project et">
+          <a class="visual" href="/EwerTrace-Showcase/" aria-label="EwerTrace">
+            <img src="trace.svg" width="560" height="208" alt="">
+            <span aria-hidden="true">01 / MCP</span>
+          </a>
+          <div class="copy">
+            <h2><a href="/EwerTrace-Showcase/">EwerTrace</a></h2>
+            <p class="sub" data-en="Cross-engine VFX diagnostics">跨引擎特效诊断与自主采集</p>
+            <p data-en="A capture succeeded but missed the frames before a flicker. Follow an agent as it recovers a lost receipt, checks draw timing and decides when to capture again.">光环迁移后反复闪烁，录制成功却漏了关键帧。跟随 Agent 找回丢失的回执，核对绘制时序，判断何时需要补采。</p>
+            <div class="meta" data-en="6 MCP tools  /  8 synthetic replays">6 个 MCP 工具　/　8 组合成回放</div>
+            <div class="actions">
+              <a class="primary" href="/EwerTrace-Showcase/"><span data-en="Explore demo">在线体验</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a class="secondary" href="https://github.com/Evan-Fantasque/EwerTrace-Showcase"><span data-en="Source">查看源码</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="project tr">
+          <a class="visual" href="/TierRouter-Showcase/" aria-label="TierRouter">
+            <img src="router.svg" width="560" height="208" alt="">
+            <span aria-hidden="true">02 / LLM</span>
+          </a>
+          <div class="copy">
+            <h2><a href="/TierRouter-Showcase/">TierRouter</a></h2>
+            <p class="sub" data-en="Model routing & context engineering">多模型调度与上下文工程</p>
+            <p data-en="One person quotes another in a group chat. Inspect what reaches the answering model, how the context budget is spent and whose memory gets updated.">群聊里有人引用了另一位成员的发言。查看主答模型读到了什么、上下文预算如何分配，以及这次对话会写入谁的记忆。</p>
+            <div class="meta" data-en="AstrBot  /  7 routing cases  /  Context cost">AstrBot　/　7 个路由案例　/　Token 开销对照</div>
+            <div class="actions">
+              <a class="primary" href="/TierRouter-Showcase/"><span data-en="Explore demo">在线体验</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a class="secondary" href="https://github.com/Evan-Fantasque/TierRouter-Showcase"><span data-en="Source">查看源码</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="note" data-en="Both demos replay prepared data in your browser. No login or API keys required. TierRouter is presented in Chinese.">两个演示都在浏览器中回放预先生成的数据，无需登录或配置密钥。</p>
+    </section>
+    <section id="automation">
+      <p class="eyebrow"><i></i> PROJECT HISTORY</p>
+      <h2 data-en="From a desktop UI to task automation">从图形界面到任务自动化</h2>
+      <p class="lead" data-en="Two generations of Windows tools for solo play in BanG Dream! Girls Band Party! on the MuMu emulator.">围绕《BanG Dream! 少女乐团派对！》开发的两代 Windows 工具，运行于 MuMu 模拟器环境。</p>
+      <div class="history">
+        <article>
+          <div class="version"><span data-en="Earlier work">前身</span><h3>autodoriUI</h3></div>
+          <div class="story">
+            <p><span data-en="Built on ">基于 </span><a href="https://github.com/EvATive7/autodori">EvATive7/autodori</a><span data-en=", the original command-line project. This fork brings mode selection, retry limits and live parameter tuning into a graphical control panel. A floating window keeps logs and start/stop controls within reach."> 的命令行版本二次开发。将模式选择、重试上限和参数调试整合进图形控制面板，用置顶悬浮窗查看日志和控制任务启停。</span></p>
+            <div class="meta" data-en="Python  /  Desktop UI  /  Live diagnostics">Python　/　图形控制面板　/　实时调试</div>
+          </div>
+          <div class="links">
+            <a href="https://github.com/Evan-Fantasque/autodoriUI"><span data-en="Source">查看源码</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://github.com/Evan-Fantasque/autodoriUI/releases"><span data-en="Releases">历史版本</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </article>
+        <article>
+          <div class="version"><span data-en="Successor">后续项目</span><h3>MAautodori</h3></div>
+          <div class="story">
+            <p data-en="For the Simplified Chinese edition, MaaFramework and MXU coordinate screen recognition, chart parsing and solo-play tasks. The client records run diagnostics, checks its components after an update and rolls back if the check fails.">面向简中服单人模式，使用 MaaFramework 和 MXU 串联界面识别、谱面解析与任务执行。客户端保留每场诊断记录，更新时检查组件能否启动，自检失败便回滚。</p>
+            <div class="meta" data-en="MaaFramework  /  MXU  /  OCR  /  Incremental updates">MaaFramework　/　MXU　/　OCR　/　增量更新</div>
+          </div>
+          <div class="links">
+            <a href="https://github.com/Evan-Fantasque/MAautodori"><span data-en="Source">查看源码</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://github.com/Evan-Fantasque/MAautodori/releases"><span data-en="Releases">发布版本</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Evan-Fantasque</span>
+    <a href="https://github.com/Evan-Fantasque/evan-fantasque.github.io"><span data-en="Site source">本站源码</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+  </footer>
+</body>
+</html>
