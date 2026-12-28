@@ -60,21 +60,8 @@ h1{font-size:clamp(36px,4.3vw,57px);letter-spacing:-.045em;margin:12px 0}
 .byline svg{width:30px;height:30px;color:var(--tone)}
 .byline h3{font-size:26px;letter-spacing:-.75px}
 .themes{font-size:15px;font-weight:600;color:var(--tone);margin:12px 0}
-.context,.work{color:var(--body);font-size:15px;line-height:1.85;text-wrap:pretty}
-.work{margin:9px 0 21px}
-.result{padding:17px 19px;background:#eaf4f0;border-radius:11px;color:#375654;font-size:13px}
-.studies article+article .result{background:#f0eef9;color:#4d466b}
-.metric{font-size:29px;line-height:1.25;letter-spacing:-.03em;font-weight:700;color:var(--tone);font-variant-numeric:tabular-nums;margin-bottom:7px}
-.metric span{font-weight:500;color:var(--ink)}
-.metric .to{padding:0 4px;color:var(--tone)}
-.decision h4{margin:0 0 7px;color:var(--tone);font-size:17px;line-height:1.45}
-.decision p{font-size:14px;line-height:1.75;text-wrap:pretty}
-.decision details{border-top:1px solid #d9d4ec;margin-top:10px;padding-top:9px}
-.decision summary{cursor:pointer;color:#554086;font-size:14px;font-weight:600}
-.decision summary:hover{text-decoration:underline;text-underline-offset:3px}
-.decision summary:focus-visible{outline:2px solid var(--tone);outline-offset:3px}
-.decision details p{margin-top:7px}
-.metric small{font-size:17px;letter-spacing:0}
+.studies article>p:not(.themes){color:var(--body);font-size:15px;line-height:1.85;text-wrap:pretty}
+.studies article>p:not(.themes)+p{margin-top:12px}
 #projects h2,#automation h2{font-size:clamp(27px,3.25vw,40px);letter-spacing:-.03em;margin:12px 0}
 .history{margin-top:30px;border-top:1px solid var(--rule)}
 .history article{position:relative;display:grid;grid-template-columns:24% minmax(0,1fr) max-content;align-items:start;gap:35px;padding:33px 15px 33px 40px}
@@ -136,8 +123,6 @@ footer.wrap{padding:26px 0 34px;border-top:1px solid var(--rule);justify-content
  .studies article+article{border-top:1px solid var(--rule)}
  .byline h3{font-size:23px}
  .themes{font-size:14px}
- .metric{font-size:25px}
- .context,.work{font-size:15px}
  .history{margin-top:20px}
  .history article{display:block;padding:24px 0 25px 30px}
  .history article::after{top:30px}

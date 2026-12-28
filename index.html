@@ -77,7 +77,7 @@
     <section id="projects" aria-labelledby="projects-title">
       <p class="eyebrow"><i></i> SELECTED PROJECTS</p>
       <div class="section-title">
-        <h2 id="projects-title" data-en="Real-time systems & AI evaluation">实时系统与 AI 评测</h2>
+        <h2 id="projects-title" data-en="Game development &amp; applied AI">游戏开发与 AI 应用</h2>
         <span class="scope">
           <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
             <rect x="4" y="8" width="12" height="10" rx="2"/><path d="M6.5 8V5a3.5 3.5 0 0 1 7 0v3M10 12v2"/>
@@ -93,13 +93,11 @@
             </svg>
             <h3>Project Pygoscelis</h3>
           </div>
-          <p class="themes" data-en="Systems architecture · Real-time interaction · Performance">复杂系统架构 · 实时交互 · 性能优化</p>
-          <p class="context" data-en="A single-player action RPG prototype built with Unreal Engine 5 and C++. The Gameplay Ability System coordinates skill activation and cooldowns. Queued inputs, the cast bar, animation and visual effects stay aligned as the player moves or interrupts a cast.">「企鹅计划」是基于 Unreal Engine 5 与 C++ 的单人动作 RPG 原型。通过 GAS 管理技能释放与冷却，协调输入队列、施法进度、角色动画和特效，让移动与打断及时反映在战斗界面中。</p>
-          <p class="work" data-en="Profiling a particle-heavy effect exposed repeated transform and curve calculations. Reusing results within each update and updating trail meshes in place preserved the original sample density.">针对粒子密集时的卡顿，定位到重复的挂点变换和曲线求值。在单次更新内复用计算结果，拖尾网格拓扑不变时就地更新，保留原有采样精度。</p>
-          <div class="result">
-            <p class="metric"><span>100.04</span> <span class="to">→</span> 8.03 <small>ms</small></p>
-            <p data-en="Median CPU time per update for one effect, at the same 1.25 s playback position. This measurement covers the effect update only.">同一特效在播放至 1.25 秒时，单次更新的 CPU 耗时中位数。测量范围仅限该特效的更新过程。</p>
-          </div>
+          <p class="themes" data-en="Unreal Engine 5 · C++ · Combat systems">Unreal Engine 5 · C++ · 战斗系统</p>
+          <p data-en="Project Pygoscelis is a single-player action RPG prototype with roguelite progression. Players plot a route north, weighing a stop for supplies against a string of tougher fights. The skills and relics they find along the way shape how they take on the boss.">「企鹅计划」是一款带有 Roguelite 玩法的单人动作 RPG 原型。玩家在沙盘上规划北行路线，可以去聚落补给，也可以连续挑战强敌。每局获得的技能和藏品不同，玩家要据此调整搭配，迎战首领。</p>
+          <p data-en="When an attack warning appears underfoot, players have to decide whether to finish casting or move to safety. I use Unreal’s Gameplay Ability System to manage abilities and cooldowns. When movement interrupts a cast, the cast bar, animation and effects respond together.">脚下亮起攻击预警时，玩家要决定是冒险完成施法，还是立刻走位。我用 UE 的 Gameplay Ability System 管理技能和冷却。移动一旦打断施法，读条、角色动画和特效就会同步响应。</p>
+          <p data-en="I split the end of each battle into two steps, saving the result and returning to the map. A failed save can be retried with the original reward choices. If the save succeeds but the map fails to load, the game retries only the transition to avoid duplicate rewards.">我把战斗结算和返回沙盘拆成两个可以单独重试的步骤。存档失败时，重试会保留已经抽出的奖励选项。存档成功后若地图加载失败，就只重新加载地图，避免重复发奖。</p>
+          <p data-en="I traced a hitch in a particle effect to repeated calculations. I reused attachment transforms and curve values within each update and updated trail meshes in place, keeping the same sample density. At 1.25 seconds into that effect, median CPU time per update fell from 100.04 ms to 8.03 ms.">排查特效卡顿时，我发现许多粒子都在重复计算。我让它们复用挂点变换和曲线求值结果，就地更新拖尾网格，保留原有采样密度。同一特效播放到 1.25 秒时，单次更新的 CPU 耗时中位数从 100.04 ms 降至 8.03 ms。</p>
         </article>
         <article>
           <div class="byline">
@@ -109,17 +107,11 @@
             </svg>
             <h3>PASS Practice</h3>
           </div>
-          <p class="themes" data-en="Multimodal AI · Model evaluation · Quality assurance">多模态 AI · 模型评测 · 质量保障</p>
-          <p class="context" data-en="A team project for peer learning facilitators rehearsing classroom introductions. I worked on AI dialogue and feedback, linking transcript excerpts, speech timing, pitch and video observations to passages that learners can replay.">面向同伴学习辅导员的课堂宣讲练习平台。团队项目中，我负责生成式 AI 对话与反馈，将转写文本、语音节奏、音高和视频姿态观察关联到可回放的片段，方便练习者核对每条建议。</p>
-          <p class="work" data-en="Blind review tests checked whether feedback was supported by the recording. For example, the system can suggest a gentler invitation without claiming the audience lost interest. Separate paired tests checked transcript edits.">通过盲测检查反馈是否有证据支持。例如，可以建议练习者换用更温和的邀请语气，但不能凭语气推断听众已经走神。另用成对样例检查转写修改。</p>
-          <div class="result decision">
-            <h4 data-en="Why does the cloud model only need JSON text?">为什么只给云端模型发送 JSON 文本？</h4>
-            <p data-en="I chose local processing so learners can replay the relevant phrase and our team can switch models without analyzing the recording again. The local server transcribes speech, measures pauses and pitch changes, and tracks body movements in video. Only the confirmed transcript and time-aligned measurements go to the cloud model as plain JSON text.">我希望每条建议都能回放核对，换模型时也能复用同一份分析。因此我选择在本地转写语音、测量停顿与音高变化、追踪视频中的身体姿态。音视频留在本地服务端，云端模型只接收按时间戳对齐的原话和测量值，格式为 JSON 纯文本。</p>
-            <details>
-              <summary data-en="What did the direct video comparison reveal?">同一段录像，直接传视频会有什么不同？</summary>
-              <p data-en="I tested both inputs on the same clip. With video, the model noticed a pencil tilting, a detail the pose tracker missed. With JSON, it located the rise in pitch. A second model with no audio or video support found the same rise from those measurements.">我用同一段录像做了对照。直接传视频时，模型注意到了姿态追踪漏掉的铅笔倾斜。输入 JSON 文本时，模型能指出哪一刻音高上扬。换用另一个不支持音视频输入的模型，也能凭同一份测量值定位这次升调。</p>
-            </details>
-          </div>
+          <p class="themes" data-en="Multimodal analysis · Generative AI · Model evaluation">多模态分析 · 生成式 AI · 模型评测</p>
+          <p data-en="PASS Practice helps peer learning facilitators rehearse classroom introductions. I was responsible for the AI dialogue and feedback features. Learners can replay the passage behind each suggestion and decide what to try in their next rehearsal.">PASS Practice 帮助同伴学习辅导员练习课堂宣讲。在这个团队项目中，我负责生成式 AI 对话与反馈。练习者可以回放每条建议对应的片段，听听自己当时是怎么说的，再决定下一次怎么练。</p>
+          <p data-en="To compare models without reprocessing the recording, I kept audio and video on the local server. It transcribes speech, measures pauses and pitch, and tracks posture. I send only the confirmed transcript and time-aligned measurements to the cloud model as plain JSON text.">我希望换模型时能复用同一份分析。为此，我选择让本地服务端转写语音、测量停顿和音高变化、追踪视频中的身体姿态。原始音视频留在本地，我只把按时间对齐的转写稿和测量值以 JSON 纯文本发给云端模型。</p>
+          <p data-en="I tested both approaches on the same 12-second clip. With video, the model spotted a pencil tilting, a detail the pose tracker missed. With JSON, it pinpointed a pitch rise from 11.49 to 11.76 seconds. A second model with no audio or video input also detected the rise from the same measurements.">我用同一段约 12 秒的录像做了对照。直接输入视频时，模型看到了姿态追踪漏掉的铅笔倾斜动作。输入 JSON 时，它准确指出第 11.49 至 11.76 秒音调上扬。另一款不支持音视频输入的模型也从中识别出了这次升调。</p>
+          <p data-en="I used blind reviews to check the evidence behind each suggestion. The model can suggest a warmer invitation to speak, but tone alone can’t tell us whether the audience lost interest. I tested transcript edits separately on paired examples.">我还用盲测检查反馈有没有超出证据范围。比如，模型可以建议练习者用更温和的语气邀请同学发言，却不能仅凭说话人的语气断定听众已经走神。转写稿的修改则用成对样例单独核对。</p>
         </article>
       </div>
     </section>
