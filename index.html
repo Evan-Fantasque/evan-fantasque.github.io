@@ -112,9 +112,13 @@
           <p class="themes" data-en="Multimodal AI · Model evaluation · Quality assurance">多模态 AI · 模型评测 · 质量保障</p>
           <p class="context" data-en="A team project for peer learning facilitators rehearsing classroom introductions. I worked on AI dialogue and feedback, linking transcript excerpts, speech timing, pitch and video observations to passages that learners can replay.">面向同伴学习辅导员的课堂宣讲练习平台。团队项目中，我负责生成式 AI 对话与反馈，将转写文本、语音节奏、音高和视频姿态观察关联到可回放的片段，方便练习者核对每条建议。</p>
           <p class="work" data-en="Blind review tests checked whether feedback was supported by the recording. For example, the system can suggest a gentler invitation without claiming the audience lost interest. Separate paired tests checked transcript edits.">通过盲测检查反馈是否有证据支持。例如，可以建议练习者换用更温和的邀请语气，但不能凭语气推断听众已经走神。另用成对样例检查转写修改。</p>
-          <div class="result">
-            <p class="metric"><span>4/8</span> <span class="to">→</span> 8/8</p>
-            <p data-en="Reference matches for existing rules and the review agent on eight team-authored cases. The agent also matched all six transcript-edit pairs. Results apply only to these fixed tests.">团队自编的 8 个表达反馈样例中，原规则与复核 Agent 分别有 4 个、8 个符合参考判断。另有 6 对转写修改样例全部符合。结果仅限这组固定测试。</p>
+          <div class="result decision">
+            <h4 data-en="Why does the cloud model only need JSON text?">为什么只给云端模型发送 JSON 文本？</h4>
+            <p data-en="I chose local processing so learners can replay the relevant phrase and our team can switch models without analyzing the recording again. The local server transcribes speech, measures pauses and pitch changes, and tracks body movements in video. Only the confirmed transcript and time-aligned measurements go to the cloud model as plain JSON text.">我希望每条建议都能回放核对，换模型时也能复用同一份分析。因此我选择在本地转写语音、测量停顿与音高变化、追踪视频中的身体姿态。音视频留在本地服务端，云端模型只接收按时间戳对齐的原话和测量值，格式为 JSON 纯文本。</p>
+            <details>
+              <summary data-en="What did the direct video comparison reveal?">同一段录像，直接传视频会有什么不同？</summary>
+              <p data-en="I tested both inputs on the same clip. With video, the model noticed a pencil tilting, a detail the pose tracker missed. With JSON, it located the rise in pitch. A second model with no audio or video support found the same rise from those measurements.">我用同一段录像做了对照。直接传视频时，模型注意到了姿态追踪漏掉的铅笔倾斜。输入 JSON 文本时，模型能指出哪一刻音高上扬。换用另一个不支持音视频输入的模型，也能凭同一份测量值定位这次升调。</p>
+            </details>
           </div>
         </article>
       </div>
